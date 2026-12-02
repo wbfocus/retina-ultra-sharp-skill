@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*.tmp_raw.png
+.env
+.DS_Store
+Thumbs.db
