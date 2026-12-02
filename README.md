@@ -1,6 +1,6 @@
-# 全平台超清配图 · 2x+ Retina 无损渲染 Skill (`retina-ultra-sharp-skill`)
+# 通用网页代码制图 · 2x/3x Retina 无损超清渲染 Skill (`retina-ultra-sharp-skill`)
 
-> 彻底解决 **X / Twitter、WordPress 博客（子比 / 一为主题）、微信公众号、知乎专栏与官网 Banner** 配图发虚、锯齿、`-scaled` 强制降采样与 WAF 拦截问题的跨平台 Agent Skill 与 CLI 工具套件。
+> **适用任何「写 HTML/CSS/SVG/图表代码 + 无头浏览器截图生成图片」的场景**——无论是数据看板（ECharts / SVG / Canvas / Mermaid）、PPT/报告配图、产品海报、UI 截屏，还是 X / WordPress / 公众号 / 知乎封面与横幅——装上它，让每一次浏览器出图都**刀刻般锐利清晰、绝不发虚**。
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10+-3776ab.svg)](requirements.txt)

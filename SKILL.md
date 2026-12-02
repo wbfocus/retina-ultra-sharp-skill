@@ -1,12 +1,12 @@
 ---
 name: 全平台超清配图-Retina渲染
 description: >-
-  跨平台（X / Twitter 长文与推文配图、WordPress 博客与 AccUnion / FocusOnV2EX 特色图及专栏头图、公众号、知乎专栏、官网轮播与横幅）通用 2x+ Retina 锐利高清渲染、防发虚排雷与上线清晰度审计引擎。凡涉及制作、导出、上传配图/封面/信息图/轮播Banner，或排查图片发虚、模糊、WP降采样压缩（-scaled）、WAF拦截时使用此技能。
+  通用「HTML/CSS/SVG 网页代码写图 + 无头浏览器（Playwright / Puppeteer / Chromium）截图出图」Retina 2x/3x 超清锐利渲染与防发虚引擎。凡是在任何场景下通过写网页代码渲染生成图片、图表（ECharts / SVG / Mermaid / Canvas）、信息图、海报、数据看板、PPT配图、UI 截屏、X / 博客 / 公众号 / 知乎封面与横幅，或排查截图发虚、文字锯齿、位图拉伸、WordPress `-scaled` 降采样、CSS 3D 糊边时，一律默认调用此技能，确保输出图片刀刻般锐利清晰不发虚。
 ---
 
-# 全平台超清配图 · 2x Retina 无损渲染引擎
+# 通用网页代码制图 · 2x/3x Retina 无损超清渲染引擎
 
-本技能将「2x+ Retina 物理像素原生重绘 + 无损 WebP 直出 + 防 WP `-scaled` 降采样 + `multipart/form-data` 防 WAF 上传 + 上线像素倍率实测」固化为标准跨平台配图工作流，彻底消灭 X、博客、公众号、知乎与官网上的图片发虚问题。
+**核心定位**：只要你准备用「写 HTML/CSS/SVG/图表代码 + 无头浏览器截图」的方式来生产任何图片——无论是数据可视化看板（ECharts / Chart.js / SVG）、产品架构图、宣传海报、UI 截屏、长图文还是 X / 博客 / 公众号 / 知乎配图——本技能都能确保成图达到 **2x/3x Retina 物理像素原生清晰度，零插值发虚、零字体毛边、数学无损直出**。
 
 详细平台尺寸与排雷清单：
 - 各平台黄金宽高比与物理分辨率规范：[references/platform-specs.md](references/platform-specs.md)
